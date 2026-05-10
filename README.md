@@ -29,11 +29,3 @@ The model works by defining two separate loss functions:
 
 ---
 
-## ⚙️ Installation & Local Setup
-
-To run this project locally, follow these steps:
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://huggingface.co/spaces/YOUR_USERNAME/YOUR_SPACE_NAME](https://huggingface.co/spaces/YOUR_USERNAME/YOUR_SPACE_NAME)
-   cd YOUR_SPACE_NAME

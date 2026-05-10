@@ -1,4 +1,6 @@
-# 🎨 Task-05: Neural Style Transfer (NST) 
+# Prodigy InfoTech Task-05: Neural Style Transfer (NST) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1wdzTJw8gc8NCGPiN1kt40sdzZVyrpr-F?usp=sharing)
+
 
 This project is part of my internship at **ProDigy InfoTech**. It demonstrates the application of **Convolutional Neural Networks (CNN)** to perform Neural Style Transfer, blending the structural content of one image with the artistic style of another.
 
